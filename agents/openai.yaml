@@ -1,0 +1,5 @@
+interface:
+  display_name: "Exam Study Coach"
+  short_description: "Organize course materials and provide exam-focused tutoring"
+  brand_color: "#2563EB"
+  default_prompt: "Use $exam-study-coach to organize my course materials and coach me through a final exam."
